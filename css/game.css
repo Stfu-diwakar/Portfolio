@@ -1,11 +1,3 @@
-/* ==========================================================================
-   GAME HUD, ACHIEVEMENTS, TROPHY DRAWER & GAMIFICATION STYLING
-   ========================================================================== */
-
-/* ==========================================================================
-   STICKY GAME HUD (Top Navigation Bar)
-   ========================================================================== */
-
 .game-hud-navbar {
   position: fixed;
   top: 0;
@@ -38,7 +30,11 @@
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
   color: #070913;
   display: flex;
   align-items: center;
@@ -64,7 +60,6 @@
   letter-spacing: 0.05em;
 }
 
-/* Player Progression Gauge */
 .hud-player-gauge {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--border-subtle);
@@ -78,7 +73,11 @@
 .hud-level-badge {
   font-family: var(--font-arcade);
   font-size: 0.75rem;
-  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
   color: #070913;
   padding: 4px 8px;
   border-radius: 6px;
@@ -108,13 +107,16 @@
 .hud-xp-bar {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, var(--color-primary), var(--color-success));
+  background: linear-gradient(
+    90deg,
+    var(--color-primary),
+    var(--color-success)
+  );
   border-radius: 999px;
   box-shadow: 0 0 8px var(--color-primary-glow);
   transition: width 0.5s ease;
 }
 
-/* HUD Control Actions */
 .hud-actions {
   display: flex;
   align-items: center;
@@ -158,7 +160,6 @@
   gap: 4px;
 }
 
-/* Nav Links Pill */
 .hud-nav-links {
   display: flex;
   align-items: center;
@@ -183,10 +184,6 @@
   background: rgba(255, 255, 255, 0.04);
 }
 
-/* ==========================================================================
-   FLOATING XP NOTIFICATIONS & ACHIEVEMENT TOASTS
-   ========================================================================== */
-
 #xpToastContainer {
   position: fixed;
   bottom: 24px;
@@ -208,7 +205,9 @@
   align-items: center;
   gap: 10px;
   animation: floatUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-  transition: opacity 0.4s ease, transform 0.4s ease;
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
 }
 
 .xp-float-pill.fade-out {
@@ -249,10 +248,14 @@
   display: flex;
   align-items: center;
   gap: 14px;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.7), 0 0 20px var(--color-primary-glow);
+  box-shadow:
+    0 16px 36px rgba(0, 0, 0, 0.7),
+    0 0 20px var(--color-primary-glow);
   transform: translateX(120%);
   opacity: 0;
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+  transition:
+    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.4s ease;
   pointer-events: auto;
 }
 
@@ -285,10 +288,6 @@
   font-size: 0.82rem;
   color: var(--text-muted);
 }
-
-/* ==========================================================================
-   TROPHY CASE / BADGES MODAL
-   ========================================================================== */
 
 .trophy-card {
   background: rgba(255, 255, 255, 0.03);
@@ -348,13 +347,12 @@
   font-size: 0.75rem;
 }
 
-/* ==========================================================================
-   ARCADE GAME OVER OVERLAY
-   ========================================================================== */
-
 .arcade-overlay {
   position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   background: rgba(4, 6, 12, 0.92);
   backdrop-filter: blur(8px);
   display: flex;
@@ -368,11 +366,16 @@
 }
 
 @keyframes floatUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-/* Responsive adjustments */
 @media (max-width: 768px) {
   .hud-xp-track-wrap {
     display: none;

@@ -1,21 +1,13 @@
-/* ==========================================================================
-   DIWAKAR JHA - EXECUTIVE PORTFOLIO DESIGN SYSTEM
-   Modern, Precision-Engineered UI for Top-Tier Tech Recruiters & Hiring Managers
-   ========================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-
-/* ==========================================================================
-   THEME TOKENS: DARK (DEFAULT) & LIGHT
-   ========================================================================== */
-
-:root, [data-theme="dark"] {
+:root,
+[data-theme="dark"] {
   --bg-body: #080b12;
   --bg-surface: #0f1523;
   --bg-surface-elevated: #151e32;
   --bg-surface-card: rgba(15, 21, 35, 0.85);
   --bg-glass-nav: rgba(8, 11, 18, 0.88);
-  
+
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-focus: rgba(66, 133, 244, 0.45);
   --border-active: #3b82f6;
@@ -38,9 +30,10 @@
   --card-shadow-hover: 0 20px 40px -12px rgba(0, 0, 0, 0.7);
   --glow-accent: 0 0 25px rgba(59, 130, 246, 0.15);
 
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-heading: 'Space Grotesk', 'Inter', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-sans:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
 
   --grid-line-color: rgba(255, 255, 255, 0.02);
 }
@@ -77,10 +70,6 @@
   --grid-line-color: rgba(0, 0, 0, 0.02);
 }
 
-/* ==========================================================================
-   GLOBAL RESET & TYPOGRAPHY
-   ========================================================================== */
-
 * {
   box-sizing: border-box;
   margin: 0;
@@ -99,18 +88,19 @@ body {
   line-height: 1.65;
   overflow-x: hidden;
   position: relative;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Subtle Tech Mesh Background */
 .bg-ambient-grid {
   position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-image: 
+  background-image:
     linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
   background-size: 48px 48px;
@@ -125,13 +115,22 @@ body {
   transform: translateX(-50%);
   width: 800px;
   height: 400px;
-  background: radial-gradient(circle, var(--color-primary-glow) 0%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    var(--color-primary-glow) 0%,
+    transparent 70%
+  );
   filter: blur(100px);
   pointer-events: none;
   z-index: 0;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   font-weight: 700;
   color: var(--text-primary);
@@ -158,12 +157,15 @@ a:hover {
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-accent)
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-/* Section Spacing */
 section {
   position: relative;
   z-index: 1;
@@ -200,10 +202,6 @@ section {
   margin-bottom: 48px;
 }
 
-/* ==========================================================================
-   EXECUTIVE STICKY NAVBAR
-   ========================================================================== */
-
 .site-navbar {
   position: fixed;
   top: 0;
@@ -229,7 +227,11 @@ section {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
   color: #fff;
   display: flex;
   align-items: center;
@@ -274,7 +276,8 @@ section {
   transition: all 0.2s ease;
 }
 
-.nav-link-item:hover, .nav-link-item.active {
+.nav-link-item:hover,
+.nav-link-item.active {
   color: var(--text-primary);
   background: rgba(var(--color-primary-rgb), 0.08);
 }
@@ -299,7 +302,6 @@ section {
   color: var(--color-primary);
 }
 
-/* Primary CTA Buttons */
 .btn-primary-tech {
   background: var(--color-primary);
   color: #fff !important;
@@ -364,10 +366,6 @@ section {
   background: rgba(var(--color-primary-rgb), 0.05);
 }
 
-/* ==========================================================================
-   HERO SECTION
-   ========================================================================== */
-
 .hero-section {
   padding-top: 150px;
   padding-bottom: 90px;
@@ -411,7 +409,6 @@ section {
   margin-bottom: 36px;
 }
 
-/* Quick Metrics Ribbon */
 .metrics-ribbon {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -445,10 +442,6 @@ section {
   font-size: 0.76rem;
   color: var(--text-muted);
 }
-
-/* ==========================================================================
-   CASE STUDIES & ARCHITECTURE SECTION
-   ========================================================================== */
 
 .case-study-card {
   background: var(--bg-surface);
@@ -514,7 +507,6 @@ section {
   margin-bottom: 8px;
 }
 
-/* Benchmark Comparison Table */
 .benchmark-table-wrap {
   background: var(--bg-body);
   border: 1px solid var(--border-subtle);
@@ -568,15 +560,12 @@ section {
   border-radius: 6px;
 }
 
-/* ==========================================================================
-   SILKY SCROLL REVEAL & MICRO-ANIMATION SYSTEM
-   ========================================================================== */
-
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(24px);
-  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), 
-              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  transition:
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
 }
 
@@ -585,11 +574,18 @@ section {
   transform: translateY(0);
 }
 
-/* Staggered Grid Transitions */
-.stagger-1 { transition-delay: 0.08s; }
-.stagger-2 { transition-delay: 0.16s; }
-.stagger-3 { transition-delay: 0.24s; }
-.stagger-4 { transition-delay: 0.32s; }
+.stagger-1 {
+  transition-delay: 0.08s;
+}
+.stagger-2 {
+  transition-delay: 0.16s;
+}
+.stagger-3 {
+  transition-delay: 0.24s;
+}
+.stagger-4 {
+  transition-delay: 0.32s;
+}
 
 .form-tech-input {
   background: var(--bg-body);
@@ -608,10 +604,6 @@ section {
   outline: none;
   color: var(--text-primary);
 }
-
-/* ==========================================================================
-   WORK EXPERIENCE TIMELINE (GOOGLE XYZ FORMAT)
-   ========================================================================== */
 
 .experience-timeline {
   position: relative;
@@ -692,10 +684,6 @@ section {
   margin-bottom: 6px;
 }
 
-/* ==========================================================================
-   TECHNICAL SKILLS TAXONOMY
-   ========================================================================== */
-
 .skill-matrix-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -762,10 +750,6 @@ section {
   color: var(--text-muted);
 }
 
-/* ==========================================================================
-   DEVELOPER CLI CONSOLE (FOR TECHNICAL RECRUITERS)
-   ========================================================================== */
-
 .cli-window {
   background: #060910;
   border: 1px solid var(--border-subtle);
@@ -794,9 +778,15 @@ section {
   border-radius: 50%;
 }
 
-.cli-dot-close { background: #ef4444; }
-.cli-dot-min { background: #f59e0b; }
-.cli-dot-max { background: #10b981; }
+.cli-dot-close {
+  background: #ef4444;
+}
+.cli-dot-min {
+  background: #f59e0b;
+}
+.cli-dot-max {
+  background: #10b981;
+}
 
 .cli-terminal-body {
   height: 360px;
@@ -852,10 +842,6 @@ section {
   background: rgba(var(--color-primary-rgb), 0.08);
 }
 
-/* ==========================================================================
-   ACADEMIC CREDENTIALS & CERTIFICATIONS
-   ========================================================================== */
-
 .edu-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -879,10 +865,6 @@ section {
   border-color: var(--border-focus);
   transform: translateY(-2px);
 }
-
-/* ==========================================================================
-   CONTACT & SCHEDULING SECTION
-   ========================================================================== */
 
 .contact-card-executive {
   background: var(--bg-surface);
@@ -926,7 +908,6 @@ section {
   flex-shrink: 0;
 }
 
-/* Modal Styling */
 .modal-tech {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -943,11 +924,16 @@ section {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-/* Mobile Responsiveness */
 @media (max-width: 991px) {
   .hero-section {
     padding-top: 110px;
@@ -957,7 +943,6 @@ section {
   }
 }
 
-/* Silky Hover Polish */
 .case-study-card,
 .experience-card,
 .skill-matrix-card,
@@ -965,9 +950,10 @@ section {
 .cert-pill-card,
 .contact-card-executive,
 .cli-window {
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), 
-              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), 
-              border-color 0.25s ease;
+  transition:
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease;
 }
 
 .case-study-card:hover {
@@ -988,14 +974,13 @@ section {
   border-color: rgba(var(--color-primary-rgb), 0.35);
 }
 
-/* Smooth Active Nav Indicator */
 .nav-link-item {
   position: relative;
   transition: color 0.25s ease;
 }
 
 .nav-link-item::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 0;
   left: 14px;
@@ -1005,7 +990,9 @@ section {
   border-radius: 2px;
   opacity: 0;
   transform: scaleX(0);
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
 }
 
 .nav-link-item:hover::after,
@@ -1014,7 +1001,6 @@ section {
   transform: scaleX(1);
 }
 
-/* Accessibility: Reduced Motion Support */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
